@@ -1,0 +1,30 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "graphly",
+  "displayName": "Graphly",
+  "version": "1.0.0",
+  "description": "Create and edit architecture diagrams, flowcharts, UML, planning boards, and clickable wireframe prototypes in Graphly over MCP.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Draw an architecture diagram of this repository in Graphly",
+    "Create a checkout flowchart with Cart, Payment, and Order confirmation in Graphly",
+    "Wireframe a mobile login and onboarding flow in Graphly"
+  ],
+  "author": {
+    "name": "Graphly AI",
+    "url": "https://graphly.click"
+  },
+  "homepage": "https://graphly.click/docs/mcp/",
+  "repository": "https://github.com/uycung/graphly-antigravity-plugin",
+  "license": "MIT",
+  "keywords": [
+    "diagrams",
+    "architecture",
+    "wireframes",
+    "uml",
+    "flowchart",
+    "planning",
+    "whiteboard",
+    "mcp"
+  ]
+}
